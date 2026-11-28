@@ -56,6 +56,17 @@ String domainUrl = com.jdon.jivejdon.util.ToolsUtil.getAppURL(request);
 <div style="border-radius: 12px; box-shadow: 0px 5px 15px rgba(150, 1, 1, 0.1);background-color: #fff;" class="box">
   
   <jsp:include page="/query/threadApprovedNewList.shtml" flush="true"></jsp:include>
+  <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7573657117119544"
+                      crossorigin="anonymous"></script>
+                 <ins class="adsbygoogle"
+                      style="display:block; text-align:center;"
+                      data-ad-layout="in-article"
+                      data-ad-format="fluid"
+                      data-ad-client="ca-pub-7573657117119544"
+                      data-ad-slot="1563488948"></ins>
+   <script>
+                      (adsbygoogle = window.adsbygoogle || []).push({});
+   </script>   
 	<div class="row">
   <main>	  	 
 	  <div id="main-content" class="col-lg-8">
