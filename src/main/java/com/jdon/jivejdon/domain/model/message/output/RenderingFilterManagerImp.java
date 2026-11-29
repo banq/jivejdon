@@ -45,7 +45,8 @@ import java.util.function.Function;
  * 
  */
 public class RenderingFilterManagerImp implements RenderingFilterManager {
-	public static final String[] DEFAULT_FILTER_CLASSES = new String[] { "com.jdon.jivejdon.domain.model.message.output.html.TextStyle",
+	public static final String[] DEFAULT_FILTER_CLASSES = new String[] { "com.jdon.jivejdon.domain.model.message.output.html.HTMLFilter",
+			"com.jdon.jivejdon.domain.model.message.output.html.TextStyle",
 			"com.jdon.jivejdon.domain.model.message.output.html.Newline", };
 	private final static Logger logger = LogManager.getLogger(RenderingFilterManagerImp.class);
 	private static XMLProperties properties = null;
