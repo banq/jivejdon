@@ -311,7 +311,7 @@ var openUploadWindow = function(url){
 <logic:notEmpty name="property"  property="name" >
 <ul><li>
    <bean:write name="property"  property="name" />:
-   <bean:write name="accountProfileForm"  property='<%= "property[" + i + "].value" %>'   filter="false" />
+   <bean:write name="accountProfileForm"  property='<%= "property[" + i + "].value" %>'   filter="true" />
 </li></ul>
 </logic:notEmpty>
 </logic:iterate>  
