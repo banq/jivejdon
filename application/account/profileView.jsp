@@ -67,7 +67,7 @@
    <bean:write name="property"  property="name"  />&nbsp;&nbsp;
    </td>
   <td nowrap>
-   <bean:write name="accountProfileForm"  property='<%= "property[" + i + "].value" %>'   filter="false" />
+   <bean:write name="accountProfileForm"  property='<%= "property[" + i + "].value" %>'   filter="true" />
   </td>
 </tr>
 </logic:iterate>  
