@@ -10,10 +10,7 @@ if (!com.jdon.jivejdon.util.ToolsUtil.checkHeaderCacheForum(24 * 60 * 60, this.g
     return ;
 }	
 %>
-<%
-    response.setHeader("X-Robots-Tag", "noindex, nofollow");
-%>
- <meta name="robots" content="noindex, nofollow">
+
 <bean:parameter id="count" name="count" value="10"/>
 <%
 String coutlength = (String)pageContext.getAttribute("count");
