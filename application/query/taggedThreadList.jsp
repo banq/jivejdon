@@ -135,8 +135,7 @@ String domainUrl = com.jdon.jivejdon.util.ToolsUtil.getAppURL(request);
 <%if(pagestartInt == 0 ) {%>
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7573657117119544" crossorigin="anonymous"></script>
 <%}%>
-   <%@include file="../common/IncludeTopHead.jsp"%>
-   <meta name="robots" content="noindex, nofollow">        
+   <%@include file="../common/IncludeTopHead.jsp"%>     
    <meta name="Description" content="有关<logic:notEmpty  name="title"><bean:write name="title" /></logic:notEmpty>系列">
 <meta name="Keywords" content="<logic:notEmpty  name="title"><bean:write name="title" /></logic:notEmpty>">
 <link rel="canonical" href="<%=domainUrl%>/tag/<bean:write name="tagID"/>/"/>  
@@ -144,10 +143,10 @@ String domainUrl = com.jdon.jivejdon.util.ToolsUtil.getAppURL(request);
 <%if(pagestartInt != 0 ) {%> 
     <%if(pagestartInt-pagecountInt>0 ) {%>  
         <link rel="prev" href="<%=domainUrl%>/tag/<bean:write name="tagID"/>/<%=(pagestartInt-pagecountInt)%>"/>
-        
+        <meta name="robots" content="noindex, nofollow">   
     <%}else{%>
         <link rel="prev" href="<%=domainUrl%>/tag/<bean:write name="tagID"/>/"/>
-
+        <meta name="robots" content="noindex, nofollow">   
      <%}%>
  <%}%>
  <%if((pagestartInt+pagecountInt) < pageAllcountInt ) {%> 
