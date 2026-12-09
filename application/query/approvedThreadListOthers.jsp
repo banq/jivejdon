@@ -46,6 +46,7 @@ String domainUrl = com.jdon.jivejdon.util.ToolsUtil.getAppURL(request);
   <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7573657117119544" crossorigin="anonymous"></script>
 <%}%>
    <%@include file="../common/IncludeTopHead.jsp"%>
+   <meta name="robots" content="noindex, nofollow">
  <meta name="Description" content="近期最新又最佳的热点科技趋势">
 <link rel="canonical" href="<%=domainUrl%>/approval/">      
  
@@ -53,10 +54,10 @@ String domainUrl = com.jdon.jivejdon.util.ToolsUtil.getAppURL(request);
    <%if(pagestartInt != 0 ) {%> 
         <%if(pagestartInt-pagecountInt>0 ) {%>  
             <link rel="prev" href="<%=domainUrl%>/approval/<%=(pagestartInt-pagecountInt)%>"/>
-            <meta name="robots" content="noindex, nofollow">
+            
         <%}else{%>
             <link rel="prev" href="<%=domainUrl%>/approval/"/>
-            <meta name="robots" content="noindex, nofollow">
+  
          <%}%>
         <%}%>
           

@@ -52,16 +52,16 @@ int randomIdx = 0;
    <script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-7573657117119544" crossorigin="anonymous"></script> 	
    <%@include file="../common/IncludeTopHead.jsp"%>
  
-   
+   <meta name="robots" content="noindex, nofollow">
   <link rel="canonical" href="<%=domainUrl%>/tag/"/>  
  
 <%if(pagestartInt != 0 ) {%> 
     <%if(pagestartInt-pagecountInt>0 ) {%>  
         <link rel="prev" href="<%=domainUrl%>/tag/page/<%=(pagestartInt-pagecountInt)%>"/>
-        <meta name="robots" content="noindex, nofollow">
+        
     <%}else{%>
         <link rel="prev" href="<%=domainUrl%>/tag/"/>
-        <meta name="robots" content="noindex, nofollow">
+       
      <%}%>
  <%}%>          
  <%if((pagestartInt+pagecountInt) < pageAllcountInt ) {%> 
